@@ -9,6 +9,7 @@ import { ExpertiseSection } from './components/ExpertiseSection';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
+import { ScrollArrow } from './components/ScrollArrow';
 import { TeachingSection } from './components/TeachingSection';
 
 export default function App() {
@@ -32,6 +33,7 @@ export default function App() {
       </main>
 
       <Footer />
+      <ScrollArrow />
     </div>
   );
 }

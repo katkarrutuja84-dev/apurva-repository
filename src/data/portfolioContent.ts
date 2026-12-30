@@ -43,6 +43,7 @@ export const PORTFOLIO_CONTENT = {
     welcomeKicker: 'Welcome · Academic Portfolio',
     heroSummary:
       'Welcome to the academic portfolio of Professor Apurva Katkar. Add a concise welcome statement introducing academic focus, department affiliation, or teaching philosophy here.',
+    profilePhoto: '/src/assets/images/professor_profile_portrait_1798642804620.jpg',
   },
 
   navigation: [
